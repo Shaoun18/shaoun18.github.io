@@ -27,9 +27,11 @@ function Job({ job, first }: { job: Job; first: boolean }) {
 
 export default function Experience() {
   return (
-    <Section id="experience" title="Software Development">
+    <Section id="experience" title="Software Development Experience">
       <div className="timeline">
-        {experience.map((j, i) => <Job key={j.company + j.period} job={j} first={i === 0} />)}
+        {experience.map((j, i) => (
+          <Job key={j.company + j.period} job={j} first={i === 0} />
+        ))}
       </div>
     </Section>
   );

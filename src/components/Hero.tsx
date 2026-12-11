@@ -2,10 +2,10 @@ import { LuDownload, LuMail, LuMapPin } from 'react-icons/lu';
 import { useCountUp } from '../hooks/hooks';
 
 const STATS = [
-  { n: 15, suffix: "+", label: "Projects" },
+  { n: 20, suffix: "+", label: "Projects" },
   { n: 2, suffix: "+ yr", label: "Experience" },
-  { n: 20, suffix: "+", label: "Certificates" },
-  { n: 2, suffix: "+", label: "Wordpress Plugins" },
+  { n: 25, suffix: "+", label: "Certificates" },
+  { n: 3, suffix: "+", label: "Wordpress Plugins" },
 ];
 
 function Stat({ n, suffix, label }: (typeof STATS)[number]) {

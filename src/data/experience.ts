@@ -43,7 +43,7 @@ export const experience: Experience[] = [
   "role": "Junior WordPress Plugin Developer",
   "company": "bitBirds Solutions",
   "url": "https://bitbirds.com/",
-  "period": "November 2024 – October 2025",
+  "period": "June 2024 – October 2025",
   "location": "Dhaka, Bangladesh",
   "tags": [
    "PHP",
